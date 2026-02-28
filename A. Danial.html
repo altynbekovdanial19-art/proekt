@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <title> Хаято Миядзаки </title>
+        <style>
+            body{
+                margin:0;
+                font-family: 'Arial';
+                color: #2a3a3d;
+                background: linear-gradient(to bottom, #dbf3f5  50%, #dbf3f5 50%);
+                background-color: #7eb0b7;
+            }
+            header{
+                height: 100vh;
+                background-image: url(https://i.pinimg.com/originals/4e/82/d4/4e82d435eeb1c78a58b70b0288007214.jpg?nii=t);
+                background-size: cover;
+                background-position: center;
+                color:white;
+                text-align:center;
+                justify-content: center;
+                align-items: center;
+                padding:20px;
+                font-family:'Gill Sans',sans-serif;
+
+            }
+
+        #bio{
+            padding:60 px 20px;
+            text-align:center;
+            font-family: 'Courier New', Courier, monospace;
+
+        }
+        #films {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .film-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .film {
+            width: 200px;
+            text-align: center;
+        }
+
+        .film img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .film img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #4b9cf1;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1> Хаято Миядзаки </h1>
+            <p> Мастер анимации, создатель волшебных миров Studio Ghibli </p>
+            <p> «Его фильмы соединяют магию, философию и заботу о природе, создавая уникальные миры для зрителей всех возрастов» </p>
+        </header>
+        <section id="bio">
+            <h2> Биография Хаято Миядзаки</h2>
+            <div class="one-line">
+                Хаяо Миядзаки — японский режиссёр, сценарист и аниматор, сооснователь легендарной студии Studio Ghibli. Родился 5 января 1941 года в Токио. Его работы стали эталоном анимации благодаря необыкновенной детализации, живым персонажам и философской глубине.
+
+                Миядзаки создаёт сильные женские образы, показывает красоту повседневной жизни и напоминает о важности гармонии человека с природой. Его фильмы, такие как «Унесённые призраками», «Мой сосед Тоторо» и «Принцесса Мононоке», завоевали сердца зрителей по всему миру.
+            </div>
+        </section>
+        <section id="films">
+            <h2>Популярные фильмы</h2>
+            <div class="film-list">
+                <div class="film">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B5%D1%81%D1%91%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D1%80%D0%B0%D0%BA%D0%B0%D0%BC%D0%B8?ysclid=mm6qu96xyw975150449" target="_blank">
+                        <img src="https://avatars.mds.yandex.net/i?id=cdb13fc0f23aa8ebc02da7d88b767888_l-3990263-images-thumbs&n=13" alt="Унесённые призраками">
+                        <p>Унесённые призраками (2001)</p>
+                    </a>
+                </div>
+                <div class="film">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B9_%D1%81%D0%BE%D1%81%D0%B5%D0%B4_%D0%A2%D0%BE%D1%82%D0%BE%D1%80%D0%BE?ysclid=mm6qvoihoq523187384" target="_blank">
+                        <img src="https://m.media-amazon.com/images/M/MV5BMmQxYzM4M2QtYTVjMS00NDY2LTg3NWItNzY5NDM1NWJiNGNiXkEyXkFqcGc@._V1_.jpg" alt="Мой сосед Тоторо">
+                        <p>Мой сосед Тоторо (1988)</p>
+                    </a>
+                </div>
+                <div class="film">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B5%D1%81%D1%81%D0%B0_%D0%9C%D0%BE%D0%BD%D0%BE%D0%BD%D0%BE%D0%BA%D0%B5?ysclid=mm6qsp6n5o457157650">
+                        <img src="https://m.media-amazon.com/images/M/MV5BZTcyN2Y0MDYtMGI1NC00MWQ1LWFhZGMtN2U4NTcxZGYyNjljXkEyXkFqcGc@._V1_.jpg" alt="Принцесса Мононоке">
+                        <p>Принцесса Мононоке (1997)</p>
+                    </a>
+                </div>
+                <div class="film">
+                    <a href="https://ru.wikipedia.org/wiki/Ходячий_замок_(аниме)" target="_blank">    
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/a0/Howls-moving-castleposter.jpg" alt="Ходячий замок">
+                        <p>Ходячий замок (2004)</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <footer>
+            &copy; 2026 Сайт о Хаяо Миядзаки
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1">
+                <p> Для бека агая </p>
+            </a>
+        </footer>
+    </body>
+</html>
